@@ -14,7 +14,6 @@ This repository documents my journey of learning and building data engineering p
 |Project|Description|Progress|
 |---|---|---|
 |Credit cards ELT Pipeline|Extract, load, and transform credit card data into SQLite|Complete|
-|German Election Polls ETL Pipeline|Extract, transform and load the German election polls from REST API, stored as JSON, cleaning and transform the data. Finally, load the clean data into SQLite|WIP|
 
 ## 💬 Feedback
 I'm continuously learning and improving. Feedback, suggestions, and best practices are always welcome.🤝
